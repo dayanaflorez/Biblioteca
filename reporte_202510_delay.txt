@@ -1,0 +1,10 @@
+REPORTE MENSUAL - 10/2025
+Total prestamos en el mes: 1
+
+Detalle:
+- ISBN: 555-6-22222-333-5 | Usuario: Juan Perez | Fecha: 2025-10-18T21:45:14.897402 | Estado: Devuelto | Multa actual: 3000
+
+Estadisticas generales de la biblioteca:
+Total libros: 10
+Disponibles: 5
+Prestados: 5

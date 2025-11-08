@@ -1,0 +1,15 @@
+REPORTE MENSUAL - 11/2025
+Total prestamos en el mes: 6
+
+Detalle:
+- ISBN: 123-4-12345-678-9 | Usuario: Juan Perez | Fecha: 2025-11-07T21:45:14.897214 | Estado: Activo | Multa actual: 0
+- ISBN: 978-1-00000-111-2 | Usuario: Ana Gomez | Fecha: 2025-11-07T21:45:14.897226 | Estado: Activo | Multa actual: 0
+- ISBN: 111-2-54321-999-0 | Usuario: Luis Martinez | Fecha: 2025-11-07T21:45:14.897231 | Estado: Activo | Multa actual: 0
+- ISBN: 222-3-12345-001-3 | Usuario: Marta Ruiz | Fecha: 2025-11-07T21:45:14.897234 | Estado: Activo | Multa actual: 0
+- ISBN: 333-4-98765-432-1 | Usuario: Marta Ruiz | Fecha: 2025-11-07T21:45:14.897238 | Estado: Activo | Multa actual: 0
+- ISBN: 444-5-11111-222-4 | Usuario: Pablo Torres | Fecha: 2025-11-02T21:45:14.897247 | Estado: Devuelto | Multa actual: 0
+
+Estadisticas generales de la biblioteca:
+Total libros: 10
+Disponibles: 5
+Prestados: 5

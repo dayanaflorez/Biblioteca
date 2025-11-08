@@ -1,0 +1,17 @@
+{
+  "libros": [
+    {"isbn":"123-4-12345-678-9","titulo":"Introduccion a Python","autor":"Autor A","año_publicacion":2020,"categoria":"Técnico","disponible":true},
+    {"isbn":"978-1-00000-111-2","titulo":"Historia Universal","autor":"Autor H","año_publicacion":2015,"categoria":"Historia","disponible":true},
+    {"isbn":"111-2-54321-999-0","titulo":"Fundamentos de Matematica","autor":"M. Perez","año_publicacion":2018,"categoria":"Ciencia","disponible":true},
+    {"isbn":"222-3-12345-001-3","titulo":"Arte y Sociedad","autor":"L. Gomez","año_publicacion":2005,"categoria":"Arte","disponible":true},
+    {"isbn":"333-4-98765-432-1","titulo":"Algoritmos Avanzados","autor":"Ing. Rojas","año_publicacion":2021,"categoria":"Técnico","disponible":true},
+    {"isbn":"444-5-11111-222-4","titulo":"Ficcion Moderna","autor":"C. Lopez","año_publicacion":2010,"categoria":"Ficción","disponible":true},
+    {"isbn":"555-6-22222-333-5","titulo":"Historia de la Ciencia","autor":"D. Marin","año_publicacion":1999,"categoria":"Historia","disponible":true},
+    {"isbn":"666-7-33333-444-6","titulo":"Ciencia para Todos","autor":"E. Torres","año_publicacion":2012,"categoria":"Ciencia","disponible":true}
+  ],
+  "usuarios": [
+    {"nombre":"Juan Perez","email":"juan.perez@example.com"},
+    {"nombre":"Ana Gomez","email":"ana.gomez@example.com"},
+    {"nombre":"Luis Martinez","email":"luis.martinez@example.co"}
+  ]
+}
